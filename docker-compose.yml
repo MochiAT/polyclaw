@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  polyclaw:
+    image: python:3.11-slim
+    container_name: polyclaw
+    volumes:
+      - .:/app
+    working_dir: /app
+    tty: true

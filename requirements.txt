@@ -1,2 +1,23 @@
+# Core dependencies
 requests
 python-dotenv
+
+# Data handling
+pandas
+numpy
+
+# Exchange API
+ccxt
+
+# Technical analysis
+ta
+
+# Data validation
+pydantic
+
+# Logging
+python-json-logger
+
+# Testing (optional but recommended)
+pytest
+pytest-cov
